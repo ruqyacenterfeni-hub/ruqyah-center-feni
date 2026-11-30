@@ -69,15 +69,6 @@ router.post('/login', (req, res) => {
 /**
  * POST /api/auth/logout
  */
-//== Google anylatic othentication code 
-<script async src="https://www.googletagmanager.com/gtm.js?id=G-WPXPC1DB2H"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
-
 
 
 router.post('/logout', requireAdmin, (req, res) => {
